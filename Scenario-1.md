@@ -1,4 +1,4 @@
-### User Persona
+## User Profile
 Scottish Mark Leonard
 Plays bagpipe
 University Erasmus Student
